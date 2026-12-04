@@ -1,0 +1,8 @@
+/* Small entrance details; the main transitions live beside their components in style.css */
+@keyframes softRise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes gentleGlow { 0%,100% { opacity: .55; transform: scale(.96); } 50% { opacity: .9; transform: scale(1.04); } }
+.opening-content > * { animation: softRise .8s both; }
+.opening-content h1 { animation-delay: .12s; }
+.envelope-button { animation: softRise .9s .2s both; }
+.envelope-glow { animation: gentleGlow 4s ease-in-out infinite; }
+.open-instruction { animation-delay: .35s; }

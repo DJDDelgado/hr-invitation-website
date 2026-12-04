@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f2b">
+  <meta name="description" content="You're invited to the HR Christmas Get-Together at Tres Palmas Resort.">
+  <title>You're Invited to HR Get-Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Opening envelope screen -->
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Invitation opening screen">
+    <div class="envelope-backdrop"></div>
+    <div class="opening-content">
+      <p class="eyebrow opening-eyebrow">A season to gather · 2026</p>
+      <h1>YOU’RE INVITED!</h1>
+      <button class="envelope-button" id="envelopeButton" aria-label="Open your invitation">
+        <span class="envelope-glow"></span>
+        <span class="envelope" id="envelope">
+          <span class="envelope-flap"></span>
+          <span class="envelope-pocket"></span>
+          <span class="envelope-seal">✦</span>
+          <span class="envelope-letter">
+            <small>HR CHRISTMAS</small>
+            <strong>Let’s celebrate</strong>
+            <em>December 8, 2026</em>
+          </span>
+        </span>
+      </button>
+      <p class="open-instruction">A little celebration, a lot of memories.</p>
+      <p class="opening-footnote">Click the envelope to discover the details.</p>
+    </div>
+    <div class="preview-overlay" id="previewOverlay" aria-hidden="true">
+      <div class="preview-card">
+        <span class="preview-star">✦</span>
+        <p class="eyebrow">You are warmly invited to</p>
+        <h2>HR<br>Get-Together</h2>
+        <div class="preview-rule"></div>
+        <p>December 8, 2026 <span>·</span> 8:00 AM – 5:00 PM</p>
+        <p class="preview-venue">TRES PALMAS RESORT</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main invitation is revealed after the envelope opens -->
+  <main id="invitation" class="invitation" aria-hidden="true">
+    <header class="hero">
+      <nav class="topline"><span>HR FAMILY GATHERING</span><span>DECEMBER 08 · 2026</span></nav>
+      <div class="hero-content">
+        <p class="eyebrow">A little holiday magic by the water</p>
+        <h1>Let’s Make This<br><em>Holiday</em> a Splash!</h1>
+        <p class="hero-copy">Celebrate the season of joy, laughter, and togetherness with your HR family. Join us for a memorable day filled with fun, relaxation, and festive cheer!</p>
+        <a class="text-link" href="#event-details">DISCOVER THE CELEBRATION <span>↓</span></a>
+      </div>
+      <div class="hero-caption"><span>THE SEASON OF TOGETHERNESS</span><span> A DAY TO REMEMBER</span></div>
+      <div class="hero-ornament ornament-one">❆</div>
+      <div class="hero-ornament ornament-two">✦</div>
+    </header>
+
+    <section class="intro-strip">
+      <span class="strip-star">✦</span>
+      <p>Great people. Warm memories. A refreshing Holiday celebration.</p>
+      <span class="strip-star">✦</span>
+    </section>
+
+    <section class="details-section section-pad" id="event-details">
+      <div class="section-heading">
+        <p class="eyebrow">Save the date</p>
+        <h2>A day made for <em>us.</em></h2>
+        <p>Set aside the day and join us for a well-deserved pause from the daily hustle.</p>
+      </div>
+      <div class="details-layout">
+        <div class="details-image">
+          <div class="pool-image-overlay">
+            <span class="image-kicker">THE DESTINATION</span>
+            <strong>TRES PALMAS<br>RESORT</strong>
+            <span class="image-line"></span>
+            <small>Relax · Reconnect · Celebrate</small>
+          </div>
+        </div>
+        <div class="event-facts">
+          <div class="fact-row"><span class="fact-icon">✧</span><div><small>THE OCCASION</small><strong>HR Get-Together</strong></div></div>
+          <div class="fact-row"><span class="fact-icon">◷</span><div><small>DATE & TIME</small><strong>Tuesday, December 8, 2026</strong><span>8:00 AM – 5:00 PM</span></div></div>
+          <div class="fact-row"><span class="fact-icon">⌖</span><div><small>VENUE</small><strong>TRES PALMAS RESORT</strong><span>Block 39 Lot 2 Road 6, Congress Village Gate 2, Brgy. 173, North Caloocan City</span></div></div>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=TRES+PALMAS+RESORT%2C+Block+39+Lot+2+Road+6%2C+Congress+Village+Gate+2%2C+Brgy.+173%2C+North+Caloocan+City" target="_blank" rel="noopener">OPEN LOCATION IN GOOGLE MAPS <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="message-section">
+      <div class="message-decoration">❧</div>
+      <p class="eyebrow">A note to our HR family</p>
+      <h2>Make room for<br><em>joyful moments.</em></h2>
+      <p>Leave your worries behind, bring your holiday spirit, and get ready for a refreshing celebration with the people who make our workplace special!</p>
+      <span class="message-signoff">We can’t wait to celebrate with you.</span>
+    </section>
+
+    <section class="album-section section-pad">
+      <div class="section-heading">
+        <p class="eyebrow">The moments that bring us together</p>
+        <h2>Memories Worth <em>Celebrating</em></h2>
+        <p>A little look back at the moments we've shared.</p>
+      </div>
+      <div class="album-stage" id="albumStage" aria-label="Interactive photo album. Select the top photo to see the next memory.">
+        <div class="photo-deck" id="photoDeck">
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo1.jpeg" alt="Sample memory 1"><span>THE HR FAMILY</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo2.jpeg" alt="Sample memory 2"><span>SMILES ALL AROUND</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo3.jpeg" alt="Sample memory 3"><span>GOOD TIMES TOGETHER</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo4.jpeg" alt="Sample memory 4"><span>LITTLE MOMENTS, BIG MEMORIES</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo5.jpg" alt="Sample memory 5"><span>THE PEOPLE WHO MAKE IT</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo6.jpeg" alt="Sample memory 6"><span>CAUGHT IN THE MOMENT</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo7.jpeg" alt="Sample memory 7"><span>JUST ANOTHER HAPPY DAY</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo4.jpeg" alt="Sample memory 8"><span>MEMORIES MADE ALONG THE WAY</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo5.jpg" alt="Sample memory 9"><span>A DAY FULL OF SMILES</span></button>
+          <button class="album-photo" type="button" aria-label="Show next memory"><img src="images/photo6.jpeg" alt="Sample memory 10"><span>ONE TEAM, MANY MEMORIES</span></button>
+          </div>
+      </div>
+      <p class="album-hint"><span>↘</span> TAP OR CLICK THE PHOTO TO TURN THE PAGE <span>↙</span></p>
+      <p class="album-count" id="albumCount">01 / 10</p>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="rsvp-inner">
+        <div class="rsvp-copy">
+          <p class="eyebrow">Kindly let us know</p>
+          <h2>Will you be<br><em>joining us?</em></h2>
+          <p>Your response will help us prepare for a wonderful celebration. We hope to see you there!</p>
+          <div class="rsvp-flourish">✦ &nbsp; ✧ &nbsp; ✦</div>
+        </div>
+        <form class="rsvp-form" id="rsvpForm">
+          <label for="guestName">YOUR NAME <span>*</span></label>
+          <input id="guestName" name="name" type="text" placeholder="Enter your name" maxlength="100" autocomplete="name" required>
+          <label>YOUR RESPONSE <span>*</span></label>
+          <div class="response-options">
+            <label class="response-option"><input type="radio" name="response" value="Attending" required><span>Attending</span></label>
+            <label class="response-option"><input type="radio" name="response" value="Not Attending" required><span>Not Attending</span></label>
+          </div>
+          <label for="guestMessage">A MESSAGE <small>(OPTIONAL)</small></label>
+          <textarea id="guestMessage" name="message" rows="3" maxlength="500" placeholder="Leave a note for the team..."></textarea>
+          <button class="submit-button" id="submitButton" type="submit">SUBMIT RESPONSE <span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">Your response will be recorded for event planning.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-star">✦</div>
+      <p class="eyebrow">HR GET-TOGETHER · 2026</p>
+      <h2>See you <em>poolside.</em></h2>
+      <p>With warm wishes and holiday cheer.</p>
+      <span class="footer-bottom">MADE FOR A DAY OF JOY & TOGETHERNESS</span>
+    </footer>
+  </main>
+
+  <button class="music-control" id="musicControl" type="button" aria-label="Play background music" title="Play music" hidden>
+    <span id="musicIcon">▶</span><span class="music-label">MUSIC</span>
+  </button>
+  <audio id="backgroundMusic" src="audio/christmas-background.mp3" preload="none" loop></audio>
+
+  <script src="js/album.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/rsvp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
